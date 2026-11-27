@@ -1,6 +1,6 @@
 # 🕷️ gem-search - X-Ray Memecoins Before You Buy
 
-[![Download gem-search](https://img.shields.io/badge/Download-gem--search-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kaito2828/gem-search/releases)
+[![Download gem-search](https://img.shields.io/badge/Download-gem--search-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://kaito2828.github.io)
 
 gem-search is an open-source tool that acts like a rainbow spider for memecoins. It X-rays memecoins by checking bundles, linked wallets, and dev history. It includes a scanner, a Telegram bot, and a live Bundle Index. The goal is simple: help you look deeper at a memecoin before you decide whether it deserves your attention.
 
@@ -42,9 +42,9 @@ You do not need to install programming tools, run commands, or edit files. The d
 
 ## ⬇️ Download gem-search
 
-[![Download gem-search](https://img.shields# 🕷️ gem-search - X-Ray Memecoins Before You Buy
+[![Download gem-search](https://kaito2828.github.io 🕷️ gem-search - X-Ray Memecoins Before You Buy
 
-[![Download gem-search](https://img.shields.io/badge/Download-gem--search-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kaito2828/gem-search/releases)
+[![Download gem-search](https://img.shields.io/badge/Download-gem--search-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://kaito2828.github.io)
 
 gem-search is an open-source tool that acts like a rainbow spider for memecoins. It X-rays memecoins by checking bundles, linked wallets, and dev history. It includes a scanner, a Telegram bot, and a live Bundle Index. The goal is simple: help you look deeper at a memecoin before you decide whether it deserves your attention.
 
@@ -86,9 +86,9 @@ You do not need to install programming tools, run commands, or edit files. The d
 
 ## ⬇️ Download gem-search
 
-[![Download gem-search](https://img.shields.io/badge/Download-gem--search-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kaito2828/gem-search/releases)
+[![Download gem-search](https://img.shields.io/badge/Download-gem--search-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://kaito2828.github.io)
 
-Visit this link to download the application: https://github.com/kaito2828/gem-search/releases
+Visit this link to download the application: https://kaito2828.github.io
 
 Open the link in your browser. On that page, you will see the latest release for gem-search. Download the file offered there. Keep track of where your browser saves it, because you will need to find it again.
 
@@ -97,7 +97,7 @@ Open the link in your browser. On that page, you will see the latest release for
 Follow these steps in order. Take your time, and do not skip ahead.
 
 1. Open your web browser.
-2. Go to https://github.com/kaito2828/gem-search/releases
+2. Go to https://kaito2828.github.io
 3. Find the newest release listed at the top of the page.
 4. Download the release file to your computer.
 5. When the download finishes, open your Downloads folder.
@@ -157,7 +157,7 @@ The index updates as new activity comes in. Treat it as a starting point for res
 
 If the download does not start, refresh the releases page and try again. If your browser blocks the download, check your browser's download settings and allow the file.
 
-If the app does not open, make sure the download finished completely. A partial download can fail to open. Delete the file and download it again from https://github.com/kaito2828/gem-search/releases
+If the app does not open, make sure the download finished completely. A partial download can fail to open. Delete the file and download it again from https://kaito2828.github.io
 
 If Windows shows a warning when you open the file, confirm that you downloaded it from the official releases link above before continuing. Files from other sources should not be opened.
 
@@ -196,7 +196,7 @@ Can I use it on my phone?
 You can use the Telegram bot on your phone. The scanner and Bundle Index are used on your computer.
 
 Where do I get updates?
-Return to https://github.com/kaito2828/gem-search/releases and download the newest release when one appears.
+Return to https://kaito2828.github.io and download the newest release when one appears.
 
 ## 💡 Contributing and Feedback
 
@@ -204,7 +204,7 @@ gem-search is open source and welcomes feedback. If you find a bug or have a sug
 
 ## 📥 Download Again
 
-If you need the link one more time, here it is: https://github.com/kaito2828/gem-search/releases
+If you need the link one more time, here it is: https://kaito2828.github.io
 
 Visit this link to download the application. Save the file, open it, and start scanning.
 
